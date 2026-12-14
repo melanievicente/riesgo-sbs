@@ -1,0 +1,6 @@
+modelo,acierto_exacto,acierto_1_escalon,mae_escalones,macro_F1_13,macro_F1_direccion
+Random_Forest,0.825,0.979,0.205,0.652,0.462
+LightGBM,0.825,0.963,0.216,0.675,0.446
+Regresion_Ridge,0.775,0.957,0.279,0.605,0.385
+MLP,0.751,0.944,0.316,0.615,0.382
+Persistencia,0.902,0.993,0.115,0.777,0.316

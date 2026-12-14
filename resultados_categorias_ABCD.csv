@@ -1,0 +1,6 @@
+modelo,accuracy,macro_F1,balanced_acc
+Persistencia,0.963,0.944,0.938
+Random_Forest,0.93,0.897,0.905
+LightGBM,0.938,0.896,0.898
+Logistica,0.857,0.81,0.843
+MLP,0.803,0.774,0.787

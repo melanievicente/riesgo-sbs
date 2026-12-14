@@ -1,0 +1,203 @@
+tipo_entidad,entidad,agencia,201201,201202,201301,201302,201401,201402,201501,201502,201601,201602,201701,201702,201801,201802,201901,201902,202001,202002,202101,202102,202201,202202,202301,202302,202401,202402,202501,202502,202601,202602
+Banco,AGROBANCO,Apoyo_y_Asociados,,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,,B,,B,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+
+Banco,AGROBANCO,Microrate,,,,,,,,,,,,,,,,,,,,,,,B-,,,,,,,
+Banco,AGROBANCO,Moodys_Local,,B+,B+,B+,A-,A-,A-,A-,A-,B+,B+,B,,,,,,,,,,,,,,,,,,
+Banco,ALFIN BANCO,Apoyo_y_Asociados,B-,B-,B-,B-,,,,,,,,,,,,,,,,,,,,,,,,,,
+Banco,ALFIN BANCO,Class_y_Asociados,,,,B,B,B,B,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,C+,C-,,,,,,,,
+Banco,ALFIN BANCO,JCR,,,,,,,,,,,,,,,,,,,,B-,B-,B-,B,B+,B+,B+,B+,B+,A-,A-
+Banco,ALFIN BANCO,Moodys_Local,B,B,B,B,B,B,B,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,C+,C-,,,,,,,,,
+Banco,ALFIN BANCO,PCR,,,,,,,,,,,,,,,,,,,,,,,B-,B+,B+,B+,B+,B+,B+,B+
+Banco,BANBIF,Class_y_Asociados,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A,,,,,,,,
+Banco,BANBIF,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+Banco,BANBIF,PCR,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,BANCO BCI,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+Banco,BANCO BCI,Class_y_Asociados,,,,,,,,,,,,,,,,,,,,,,A,,,,,,,,
+Banco,BANCO BCI,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+Banco,BANCO DE CREDITO,Apoyo_y_Asociados,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,BANCO DE CREDITO,Moodys_Local,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,BANCO DE CREDITO,PCR,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A+,A+
+Banco,BANCO EFECTIVA,Apoyo_y_Asociados,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,,,,,,,,,,,,,
+Banco,BANCO EFECTIVA,Class_y_Asociados,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,
+Banco,BANCO EFECTIVA,JCR,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A
+Banco,BANCO EFECTIVA,Moodys_Local,B,B,B,B,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,A-
+Banco,BANCO EFECTIVA,PCR,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-
+Banco,BANCO FALABELLA,Apoyo_y_Asociados,A-,A-,A-,A-,A-,A-,A-,A,A,A,A,A,A-,,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A,A
+Banco,BANCO FALABELLA,Class_y_Asociados,A-,A-,A-,,,,,,,,A,A,A,A,A,A,A,A,A-,A-,A-,A-,,,,,,,,
+Banco,BANCO FALABELLA,Moodys_Local,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,A-,A-,A-,A-,A-,A-,A-,A
+Banco,BANCO GNB,Apoyo_y_Asociados,A,A,A,A-,A-,,,,,,,,,,,,,,,,,,,,,,,,,
+Banco,BANCO GNB,Class_y_Asociados,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,
+Banco,BANCO GNB,Moodys_Local,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,,,,,,A,A,A,A,A,A,A,A
+Banco,BANCO GNB,PCR,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,BANCO PICHINCHA,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-
+Banco,BANCO PICHINCHA,Class_y_Asociados,,,,,,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,
+Banco,BANCO PICHINCHA,Moodys_Local,A-,A-,A-,A-,A-,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,A-
+Banco,BANCO PICHINCHA,PCR,A-,A-,A-,A-,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A-,A-,A-,A-,A-,A-,A-,,,
+Banco,BANCO RIPLEY,Apoyo_y_Asociados,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,,,,,,,,,,,,,,,,
+Banco,BANCO RIPLEY,Class_y_Asociados,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,B+,B+,B+,,,,,,,,,
+Banco,BANCO RIPLEY,Moodys_Local,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+
+Banco,BANCO RIPLEY,PCR,,,,,,,,,,,,,,,,,,,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+
+Banco,BANCOM,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,B+
+Banco,BANCOM,Moodys_Local,B+,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+
+Banco,BANCOM,PCR,B+,B+,B+,B+,B+,B+,B+,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,
+Banco,BANK OF CHINA (PERU),Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A+,A+
+Banco,BANK OF CHINA (PERU),Class_y_Asociados,,,,,,,,,,,,,,,,,,A,A,A,A,,,,,,,,,
+Banco,BANK OF CHINA (PERU),Moodys_Local,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,BANK OF CHINA (PERU),PCR,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,
+Banco,BBVA,Apoyo_y_Asociados,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,BBVA,Moodys_Local,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,BBVA,PCR,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,,,,,,,,,,,
+Banco,BN. SANTANDER CONS.,Apoyo_y_Asociados,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,BN. SANTANDER CONS.,Class_y_Asociados,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,
+Banco,BN. SANTANDER CONS.,Moodys_Local,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,CITIBANK DEL PERU,Apoyo_y_Asociados,A,A,A,A,A,A,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,CITIBANK DEL PERU,PCR,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,COFIDE,Apoyo_y_Asociados,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,,,A,A,A,A,A,A,A,A,A,A,A
+Banco,COFIDE,Class_y_Asociados,,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,,,,,,,,
+Banco,COFIDE,Moodys_Local,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A,A,A,A,A,A,A,A,A,,,A,A,A,A,A,A,A,A
+Banco,COMPARTAMOS BANCO,Apoyo_y_Asociados,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A,A
+Banco,COMPARTAMOS BANCO,Class_y_Asociados,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,
+Banco,COMPARTAMOS BANCO,JCR,,,,,,,,,,,,,,,,,,,,,,,,A,A,A,A,A,A,A
+Banco,COMPARTAMOS BANCO,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,A-
+Banco,DEUTSCHE BANK PERU,Apoyo_y_Asociados,A,A,A,A,A+,A+,A+,A+,A+,,,,,,,,,,,,,,,,,,,,,
+Banco,DEUTSCHE BANK PERU,Moodys_Local,A-,A-,A-,A-,A,A,A,A,A-,,,,,,,,,,,,,,,,,,,,,
+Banco,ICBC PERU BANK S.A.,Apoyo_y_Asociados,,,,,A,A,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,A+,A+
+Banco,ICBC PERU BANK S.A.,Moodys_Local,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,
+Banco,ICBC PERU BANK S.A.,PCR,,,,,,,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,INTERBANK,Apoyo_y_Asociados,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A+,A+
+Banco,INTERBANK,Class_y_Asociados,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,,,,,,,,,
+Banco,INTERBANK,Moodys_Local,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,MIBANCO,Apoyo_y_Asociados,,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,MIBANCO,Class_y_Asociados,A,A,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,,
+Banco,MIBANCO,Moodys_Local,,,,,,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,MIBANCO,PCR,A,A,A,A,A-,A-,A,,,,,,,,,,,,,,,,,,,,,,,
+Banco,NACION,Apoyo_y_Asociados,A,A,A,A,A,A,A,A,,A,,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A
+Banco,NACION,Class_y_Asociados,,,,,,,,,,,,,,,,,,,A,A,A,A,,,,,,,,
+Banco,NACION,Moodys_Local,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,,,,A,A,A,A,A,A,A,A
+Banco,SANTANDER PERU,Apoyo_y_Asociados,,,,,,,,,,,,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,SANTANDER PERU,Moodys_Local,A,A,A,A,A,A,A,A,A,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,SANTANDER PERU,PCR,A,A,A,A,A,A,A,A,A,A,A,A,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,,,
+Banco,SCOTIABANK PERU,Apoyo_y_Asociados,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Banco,SCOTIABANK PERU,Class_y_Asociados,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,,,,,,,,,,,,,,,,,,
+Banco,SCOTIABANK PERU,Moodys_Local,,,,,,,,,,,,,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+,A+
+Caja Municipal,CMAC AREQUIPA,Apoyo_y_Asociados,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,
+Caja Municipal,CMAC AREQUIPA,Class_y_Asociados,,,,,,,,,,,,,,,,,,B+,B+,B+,B+,B+,,,,,,,,
+Caja Municipal,CMAC AREQUIPA,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-
+Caja Municipal,CMAC AREQUIPA,Moodys_Local,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,,,B+,,,,,,,
+Caja Municipal,CMAC AREQUIPA,PCR,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-
+Caja Municipal,CMAC CUSCO,Apoyo_y_Asociados,,,,,,,,,,,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-
+Caja Municipal,CMAC CUSCO,Class_y_Asociados,B,B,B,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,,,,,,
+Caja Municipal,CMAC CUSCO,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-
+Caja Municipal,CMAC CUSCO,Moodys_Local,B,B,B,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,,,,,B+,B+,B+,B+,B+,B+,,
+Caja Municipal,CMAC CUSCO,PCR,,,,,,,,,,,,,,,,,,,,,,,,,B+,B+,B+,,A-,A-
+Caja Municipal,CMAC DEL SANTA,Apoyo_y_Asociados,C-,C-,D+,D+,D+,D+,D+,D+,D+,D+,D+,D+,D+,D+,D+,D+,D,D,D,D,D,D+,D+,C-,C-,C-,C-,C-,C-,C-
+Caja Municipal,CMAC DEL SANTA,Class_y_Asociados,C-,C-,D+,D+,D+,D+,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC DEL SANTA,Microrate,,,,,,,D+,D+,D+,D+,D,D,D,D,D,D,D,D,D,D,D,D+,D+,D+,D+,D+,D+,D+,D+,D+
+Caja Municipal,CMAC HUANCAYO,Apoyo_y_Asociados,,,,B,B,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC HUANCAYO,Class_y_Asociados,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,,,,,,,,,
+Caja Municipal,CMAC HUANCAYO,JCR,,,,,,,,,,,,,,,,,,,,,,B+,B+,B+,B+,A-,A-,A-,A-,A-
+Caja Municipal,CMAC HUANCAYO,Moodys_Local,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,
+Caja Municipal,CMAC HUANCAYO,PCR,,,,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-
+Caja Municipal,CMAC ICA,Apoyo_y_Asociados,,,,,,,,,,,,,,,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B,B,B,,
+Caja Municipal,CMAC ICA,Class_y_Asociados,C+,C+,C+,C+,C+,,,,,,,C+,C+,B-,B-,B-,B-,B-,B-,,,,,,,,,,,
+Caja Municipal,CMAC ICA,JCR,,,,,,,,,,,,,,,,,,,,B-,B,B,B,B,B,B,B,B,B+,B+
+Caja Municipal,CMAC ICA,Microrate,,,,,,C+,C+,C+,C+,C+,C+,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC ICA,Moodys_Local,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,B-,B-,B-,B-,B-,B-,B-,B-,B-,,,,,,,
+Caja Municipal,CMAC ICA,PCR,,,,,,,,,,,,,,,,,,,,,,,,,B,B,B,B,B+,B+
+Caja Municipal,CMAC MAYNAS,Apoyo_y_Asociados,,,,,,,,,,,,,,,C+,C+,C+,C+,C+,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-
+Caja Municipal,CMAC MAYNAS,Class_y_Asociados,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,B-,B-,B-,,,,,,,,
+Caja Municipal,CMAC MAYNAS,Microrate,C+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC MAYNAS,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,B-,B-,B-,B-,B-,B-,B-,B-
+Caja Municipal,CMAC MAYNAS,PCR,,,,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC PAITA,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,C-,C-,C-,C,C,C,C,C,C,C,C
+Caja Municipal,CMAC PAITA,Class_y_Asociados,C-,C-,D+,D+,D+,D+,D+,D+,D+,D,D,D+,D+,D+,D+,D+,D+,D+,D+,,,,,,,,,,,
+Caja Municipal,CMAC PAITA,Microrate,,,,,,D+,D+,,,,,D+,D+,D+,D+,D+,D+,D+,D+,D+,C-,C-,C,C,C,C,C,C,C,C
+Caja Municipal,CMAC PAITA,PCR,C-,C-,D,D,D,,,,D,D,D,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC PISCO,Class_y_Asociados,C,C,C,D+,E,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC PISCO,PCR,C,C,C,C,D,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Municipal,CMAC PIURA,Class_y_Asociados,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B,B,B,B,B,B,B,B,,,,,,,,
+Caja Municipal,CMAC PIURA,Microrate,,,,,,,B-,B-,B-,B-,B-,B-,B-,B,B,B,B,B,B,B,B,B,B+,B+,B+,B,B,B,B,B+
+Caja Municipal,CMAC PIURA,Moodys_Local,B-,B-,B-,B-,B-,C+,,,,,,,,,,,,,,,,,B,B,B,B,B,B,B,B
+Caja Municipal,CMAC SULLANA,Class_y_Asociados,B,B,B,B,B,B,B,B,B,B,B,B,B-,C+,C+,C+,C+,C,C,C-,C-,C-,,,,,,,,
+Caja Municipal,CMAC SULLANA,Microrate,,,,B,B-,B-,B-,B-,B-,B-,B-,B-,B-,C+,C+,C+,C,C,C-,C-,D+,C-,C-,C-,D+,,,,,
+Caja Municipal,CMAC SULLANA,Moodys_Local,B,B,B,B-,B-,B-,B-,B-,B-,B-,B-,C+,,,,,,,,,,,C,C,,,,,,
+Caja Municipal,CMAC TACNA,Class_y_Asociados,B-,B-,B-,B-,B-,B-,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C+,C,C,C-,C-,,,,,,,,,
+Caja Municipal,CMAC TACNA,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,,,C,C,C+
+Caja Municipal,CMAC TACNA,Microrate,,,,,,,,,,,,,,,,,,,,,,C-,C-,C-,C-,C-,C-,,,
+Caja Municipal,CMAC TACNA,Moodys_Local,B-,B-,B-,B-,B-,B-,C+,C+,C+,C+,C+,C+,C+,C+,C+,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C+
+Caja Municipal,CMAC TRUJILLO,Apoyo_y_Asociados,,,,,,,,,,,,B,B,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+
+Caja Municipal,CMAC TRUJILLO,Class_y_Asociados,B-,B-,B-,B-,B,B,B,B,B,B,B,B,B,B,B,,,,,B,B,B,,,,,,,,
+Caja Municipal,CMAC TRUJILLO,Moodys_Local,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B,B,B,B,B,,,,B,B+,B+,B+,B+,B+,B+,B+
+Caja Municipal,CMCP LIMA,Apoyo_y_Asociados,B,B,B-,C+,C+,C+,C,C,C,C,C,C,C,C-,C-,C-,C-,,,,,,,,,,,,,
+Caja Municipal,CMCP LIMA,Class_y_Asociados,B,B,B,B-,C+,C+,C,C,C,C,C,C,C,C-,C-,C-,C-,,,,,,,,,,,,,
+Caja Municipal,CMCP LIMA,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,C,C+,C+,C+,B-
+Caja Municipal,CMCP LIMA,Microrate,,,,,,,,,,,,,,,,,,C,C,C,C,C,C,C,C,C,C+,C+,C+,B-
+Caja Municipal,CMCP LIMA,PCR,,,,,,,,,,,,,,,,,,C,C,C,C,C,C,C,C,,,,,
+Caja Rural,CAJA LOS LIBERTADORE,Class_y_Asociados,C-,C-,C-,D+,D,D,D,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CAJA LOS LIBERTADORE,PCR,D,D,D,D,D-,D-,D-,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CR SR LUREN EL,Class_y_Asociados,C+,C+,C+,C+,C+,C-,E,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CR SR LUREN EL,PCR,C,C,C,C,C,C-,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC CAJAMARCA,Class_y_Asociados,C,C,C,C,C,C,C,C,C+,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC CAJAMARCA,Microrate,,,,,,,,C,C,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC CAJAMARCA,PCR,C-,C-,C-,C-,C-,C-,C-,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC CENCOSUD SCOTIA,Apoyo_y_Asociados,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-
+Caja Rural,CRAC CENCOSUD SCOTIA,Moodys_Local,,,,B,B,B,B,B,B,B,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-
+Caja Rural,CRAC CREDINKA,Class_y_Asociados,B-,B-,B,B,B,B,B,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC CREDINKA,PCR,B-,B-,B,B,B,B,B,B,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC DEL CENTRO,Class_y_Asociados,,,,,,,,C,C,C,C,C,C,C,C,C,C,C,,,,,,,,,,,,
+Caja Rural,CRAC DEL CENTRO,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,,,D+,D+,
+Caja Rural,CRAC DEL CENTRO,Microrate,,,,,,,,,,,,,,,,,,,C,C,C-,C,C,C,C,C-,D+,,,
+Caja Rural,CRAC DEL CENTRO,PCR,,,,,,,,C-,C-,C-,C-,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C-,C-,C-,D,
+Caja Rural,CRAC INCASUR,Apoyo_y_Asociados,,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C-,C-,C-,C-,C-,C-,C-
+Caja Rural,CRAC INCASUR,Class_y_Asociados,,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C-,C-,C-,C-,C-,,,,,,,,
+Caja Rural,CRAC INCASUR,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,C-,C-,C-,C-,C-,C-,C-,C-
+Caja Rural,CRAC LOS ANDES,Class_y_Asociados,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,,,,,,,,
+Caja Rural,CRAC LOS ANDES,JCR,,,,,,,,,,,,,,,,,,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-
+Caja Rural,CRAC LOS ANDES,Microrate,,,,B-,B-,B-,B-,B-,B-,B-,B-,,,,,,,,,,,,,,,,,C+,C+,C+
+Caja Rural,CRAC LOS ANDES,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,B-,,,,,,,
+Caja Rural,CRAC LOS ANDES,PCR,C+,C+,C+,,,,,,,,,B-,B-,B-,B-,B-,C+,,,,,,,B-,B-,B-,C+,,,
+Caja Rural,CRAC NUESTRA GENTE,Class_y_Asociados,B+,B+,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC NUESTRA GENTE,Moodys_Local,B+,B+,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC PROFINANZAS,Apoyo_y_Asociados,C,C,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC PROFINANZAS,Class_y_Asociados,C,C,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC PRYMERA,Apoyo_y_Asociados,,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C-,C-,C-,C-,C-,C-,C-,C,C,C,C
+Caja Rural,CRAC PRYMERA,Class_y_Asociados,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C,C-,C-,C-,,,,,,,,
+Caja Rural,CRAC PRYMERA,JCR,,,,,,,,,,,,,,,,,,,,,,,,,,,C,C,C,C
+Caja Rural,CRAC PRYMERA,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,C-,C-,C-,C-,,,,
+Caja Rural,CRAC PRYMERA,PCR,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC Raíz en Liquida,Apoyo_y_Asociados,,,,,,,,,,,B-,B-,B-,B-,B-,B-,C+,C+,,,,,,,,,,,,
+Caja Rural,CRAC Raíz en Liquida,Class_y_Asociados,C-,C-,C-,D+,,,,,,B-,B-,B-,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC Raíz en Liquida,JCR,,,,,,,,,,,,,,,,,,B-,B-,B-,B-,B-,C+,E,,,,,,
+Caja Rural,CRAC Raíz en Liquida,Microrate,,,,,C-,C-,D+,D,D-,B-,B-,B-,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC Raíz en Liquida,Moodys_Local,C-,C-,C-,C-,C-,C-,D,D,D,C+,B-,,,,,,,,,,,,,,,,,,,
+Caja Rural,CRAC Raíz en Liquida,PCR,,,,,,,,,,,,,B,B,B,B,B-,B-,B-,B-,C+,C+,C,E,,,,,,
+Caja Rural,CRAC SIPAN LIQUID.,Class_y_Asociados,C,C,C,C,C,C-,C-,C-,C-,C-,C-,C-,D+,D+,D,D,D-,D-,D-,D-,,,,,,,,,,
+Caja Rural,CRAC SIPAN LIQUID.,JCR,,,,,,,,,,,,,,,,D,D,D,D,E,,,,,,,,,,
+Caja Rural,CRAC SIPAN LIQUID.,Microrate,,,,,,,,C,C-,C-,C-,D+,D+,D+,D+,,,,,,,,,,,,,,,
+Caja Rural,CRAC SIPAN LIQUID.,Moodys_Local,C-,C-,C-,C-,C-,C-,C-,,,,,,,,,,,,,,,,,,,,,,,
+Financiera,AMERIKA FINANC. EL,Class_y_Asociados,B+,B+,B+,B+,B+,B+,B+,B+,B+,B,B,B,B,B,B,B,B-,B-,B-,B-,B-,B-,,,,,,,,
+Financiera,AMERIKA FINANC. EL,Moodys_Local,B+,B+,B-,B-,B-,B-,B-,B-,B-,B-,C+,C+,C+,,,,,,,,,,,,,,,,,
+Financiera,FINANC. CREDINKA,Class_y_Asociados,C+,C+,C+,C+,C+,C+,C+,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,C+,C,,,,,,,,
+Financiera,FINANC. CREDINKA,Moodys_Local,C,C,C,C,C,C,C,B-,B-,,,,,,,,,,,,,,C,C-,C-,,,,,
+Financiera,FINANC. CREDINKA,PCR,,,,,,,,,B,B,B,B,B,B,B,B,B,B,B,B-,B-,C+,C+,C,C,E,,,,
+Financiera,FINANC. PROEMPRESA,Apoyo_y_Asociados,,,,,,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,C+,C+,C+,C+,C+,C,C,C
+Financiera,FINANC. PROEMPRESA,Class_y_Asociados,B-,B,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,,,,,,,,
+Financiera,FINANC. PROEMPRESA,Moodys_Local,C+,C+,C+,C+,C+,C+,,,,C+,,,,,,,,,,,,,B-,C+,C+,C+,C+,C,C,C
+Financiera,FINANCIERA CONFIANZA,Apoyo_y_Asociados,,,,,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-
+Financiera,FINANCIERA CONFIANZA,Class_y_Asociados,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,,,,,,,,
+Financiera,FINANCIERA CONFIANZA,Moodys_Local,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,,,,,,,,,,,,A-,A-,A-,A-,A-,A-,A-,A-
+Financiera,FINANCIERA EDYFICAR,Apoyo_y_Asociados,A-,A-,A-,A,A,A,A,A,,,,,,,,,,,,,,,,,,,,,,
+Financiera,FINANCIERA EDYFICAR,Moodys_Local,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,,,,,,,,,,,,,,,
+Financiera,FINANCIERA QAPAQ,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,,,,,C+,C+
+Financiera,FINANCIERA QAPAQ,Class_y_Asociados,B+,B+,B+,B+,B+,B+,B,B,B,B,B,B,B,B,B,B-,B-,B-,B-,C+,C+,C+,,,,,,,,
+Financiera,FINANCIERA QAPAQ,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,C+,C+,C+,C,C,C,C,
+Financiera,FINANCIERA QAPAQ,PCR,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B,B,B,B,B-,B-,B-,B-,B-,C+,C+,C+,C+,C+,C+,C,C,C,C,C
+Financiera,FINANCIERA SURGIR,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-
+Financiera,FINANCIERA SURGIR,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-
+Financiera,FINANCIERA SURGIR,PCR,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,,,,
+Financiera,FINANCIERA TFC EL,Class_y_Asociados,B,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,B-,,,,,,,,,,,,,,,
+Financiera,FINANCIERA TFC EL,PCR,B+,B+,B+,B-,B-,B-,B,B,B,B,B,B,B,B-,B-,,,,,,,,,,,,,,,
+Financiera,INFINANCE XP S.A.,Apoyo_y_Asociados,,,,B,B,B,B,B,B,B,B,B,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,A-,A-
+Financiera,INFINANCE XP S.A.,Class_y_Asociados,,,,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,B+,A-,A-,A-,A-,A-,A-,A-,A-,,,,,,,,
+Financiera,INFINANCE XP S.A.,Moodys_Local,,,,B,B,B,B,,,,B+,B+,B+,B+,B+,B+,B+,,,,,,A-,A-,A-,A-,A-,A-,A-,A-
+Financiera,MITSUI AUTO FINANCE,Apoyo_y_Asociados,,,,,,,,,,,,,,,,,,,,,,,,,,,,A,A,A
+Financiera,MITSUI AUTO FINANCE,Moodys_Local,,,,,,,,,,,,,,,,,,,,,,,,,A-,A-,A-,A-,A-,A-

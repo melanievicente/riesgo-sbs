@@ -1,0 +1,91 @@
+modelo,grupo,n,macro_F1,balanced_acc,ROC_AUC
+LightGBM,TOTAL,1220,0.428,0.435,0.658
+LightGBM,Banco,567,0.372,0.369,0.602
+LightGBM,Caja Municipal,308,0.453,0.478,0.676
+LightGBM,Caja Rural,176,0.377,0.388,0.637
+LightGBM,Financiera,169,0.409,0.423,0.546
+LightGBM,anio 2014,104,0.367,0.382,0.516
+LightGBM,anio 2015,102,0.278,0.278,0.669
+LightGBM,anio 2016,96,0.388,0.385,0.519
+LightGBM,anio 2017,94,0.422,0.428,0.71
+LightGBM,anio 2018,92,0.361,0.366,0.608
+LightGBM,anio 2019,91,0.333,0.321,0.746
+LightGBM,anio 2020,93,0.45,0.428,0.708
+LightGBM,anio 2021,94,0.41,0.461,0.613
+LightGBM,anio 2022,92,0.525,0.528,0.686
+LightGBM,anio 2023,92,0.561,0.557,0.778
+LightGBM,anio 2024,91,0.453,0.526,0.764
+LightGBM,anio 2025,90,0.443,0.537,0.809
+LightGBM,anio 2026,89,0.498,0.704,0.762
+Logistica,TOTAL,1220,0.393,0.479,0.647
+Logistica,Banco,567,0.388,0.464,0.626
+Logistica,Caja Municipal,308,0.438,0.565,0.695
+Logistica,Caja Rural,176,0.366,0.407,0.629
+Logistica,Financiera,169,0.244,0.283,0.518
+Logistica,anio 2014,104,0.362,0.451,0.569
+Logistica,anio 2015,102,0.35,0.386,0.612
+Logistica,anio 2016,96,0.335,0.408,0.663
+Logistica,anio 2017,94,0.327,0.43,0.596
+Logistica,anio 2018,92,0.338,0.402,0.533
+Logistica,anio 2019,91,0.464,0.563,0.666
+Logistica,anio 2020,93,0.367,0.414,0.585
+Logistica,anio 2021,94,0.309,0.403,0.708
+Logistica,anio 2022,92,0.444,0.509,0.695
+Logistica,anio 2023,92,0.341,0.357,0.677
+Logistica,anio 2024,91,0.442,0.568,0.803
+Logistica,anio 2025,90,0.497,0.691,0.84
+Logistica,anio 2026,89,0.491,0.719,0.771
+MLP,TOTAL,1220,0.399,0.411,0.588
+MLP,Banco,567,0.378,0.381,0.532
+MLP,Caja Municipal,308,0.382,0.423,0.62
+MLP,Caja Rural,176,0.378,0.383,0.61
+MLP,Financiera,169,0.405,0.434,0.53
+MLP,anio 2014,104,0.343,0.392,0.524
+MLP,anio 2015,102,0.313,0.316,0.565
+MLP,anio 2016,96,0.492,0.471,0.622
+MLP,anio 2017,94,0.356,0.358,0.553
+MLP,anio 2018,92,0.36,0.362,0.596
+MLP,anio 2019,91,0.384,0.386,0.671
+MLP,anio 2020,93,0.482,0.466,0.583
+MLP,anio 2021,94,0.333,0.374,0.57
+MLP,anio 2022,92,0.542,0.557,0.686
+MLP,anio 2023,92,0.333,0.34,0.509
+MLP,anio 2024,91,0.403,0.455,0.563
+MLP,anio 2025,90,0.333,0.391,0.54
+MLP,anio 2026,89,0.515,0.7,0.772
+Persistencia,TOTAL,1220,0.307,0.333,0.5
+Persistencia,Banco,567,0.318,0.333,0.5
+Persistencia,Caja Municipal,308,0.299,0.333,0.5
+Persistencia,Caja Rural,176,0.291,0.333,0.5
+Persistencia,Financiera,169,0.3,0.333,0.5
+Persistencia,anio 2014,104,0.302,0.333,0.5
+Persistencia,anio 2015,102,0.303,0.333,0.5
+Persistencia,anio 2016,96,0.311,0.333,0.5
+Persistencia,anio 2017,94,0.304,0.333,0.5
+Persistencia,anio 2018,92,0.308,0.333,0.5
+Persistencia,anio 2019,91,0.308,0.333,0.5
+Persistencia,anio 2020,93,0.304,0.333,0.5
+Persistencia,anio 2021,94,0.309,0.333,0.5
+Persistencia,anio 2022,92,0.304,0.333,0.5
+Persistencia,anio 2023,92,0.297,0.333,0.5
+Persistencia,anio 2024,91,0.318,0.333,0.5
+Persistencia,anio 2025,90,0.316,0.333,0.5
+Persistencia,anio 2026,89,0.305,0.333,0.5
+Random_Forest,TOTAL,1220,0.444,0.466,0.699
+Random_Forest,Banco,567,0.366,0.361,0.686
+Random_Forest,Caja Municipal,308,0.428,0.487,0.675
+Random_Forest,Caja Rural,176,0.431,0.451,0.668
+Random_Forest,Financiera,169,0.463,0.499,0.625
+Random_Forest,anio 2014,104,0.357,0.4,0.629
+Random_Forest,anio 2015,102,0.447,0.452,0.64
+Random_Forest,anio 2016,96,0.376,0.393,0.737
+Random_Forest,anio 2017,94,0.454,0.438,0.685
+Random_Forest,anio 2018,92,0.379,0.387,0.648
+Random_Forest,anio 2019,91,0.288,0.295,0.722
+Random_Forest,anio 2020,93,0.518,0.508,0.715
+Random_Forest,anio 2021,94,0.419,0.465,0.673
+Random_Forest,anio 2022,92,0.488,0.477,0.647
+Random_Forest,anio 2023,92,0.448,0.47,0.813
+Random_Forest,anio 2024,91,0.454,0.627,0.826
+Random_Forest,anio 2025,90,0.477,0.665,0.85
+Random_Forest,anio 2026,89,0.499,0.724,0.768

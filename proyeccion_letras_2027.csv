@@ -1,0 +1,45 @@
+entidad,tipo_entidad,nota_actual_int,nota_actual,nota_proyectada_int,nota_proyectada,tendencia_2027,variacion_escalones,prob_empeora,prob_igual,prob_mejora
+BANCO DE CREDITO,Banco,1,A+,1,A+,Se mantiene,Sin cambio,1.1,97.6,1.3
+BANK OF CHINA (PERU),Banco,2,A,1,A+,Mejora,Sube 1 escalón,2.6,90.9,6.5
+BBVA,Banco,1,A+,1,A+,Se mantiene,Sin cambio,1.1,97.2,1.6
+CITIBANK DEL PERU,Banco,1,A+,1,A+,Se mantiene,Sin cambio,3.6,94.8,1.6
+ICBC PERU BANK S.A.,Banco,2,A,1,A+,Mejora,Sube 1 escalón,3.9,86.1,9.9
+INTERBANK,Banco,1,A+,1,A+,Se mantiene,Sin cambio,1.3,95.9,2.9
+SANTANDER PERU,Banco,1,A+,1,A+,Se mantiene,Sin cambio,1.4,96.1,2.5
+SCOTIABANK PERU,Banco,1,A+,1,A+,Se mantiene,Sin cambio,1.1,97.7,1.3
+BANBIF,Banco,2,A,2,A,Se mantiene,Sin cambio,1.1,92.7,6.2
+BANCO BCI,Banco,2,A,2,A,Se mantiene,Sin cambio,1.3,96.9,1.8
+BANCO FALABELLA,Banco,2,A,2,A,Se mantiene,Sin cambio,1.2,88.8,10.0
+BANCO GNB,Banco,2,A,2,A,Se mantiene,Sin cambio,1.1,97.8,1.1
+BN. SANTANDER CONS.,Banco,2,A,2,A,Se mantiene,Sin cambio,1.0,96.2,2.8
+COFIDE,Banco,2,A,2,A,Se mantiene,Sin cambio,1.4,97.4,1.2
+COMPARTAMOS BANCO,Banco,2,A,2,A,Se mantiene,Sin cambio,1.0,87.7,11.3
+MIBANCO,Banco,2,A,2,A,Se mantiene,Sin cambio,1.2,96.5,2.4
+MITSUI AUTO FINANCE,Financiera,3,A-,2,A,Mejora,Sube 1 escalón,2.5,89.3,8.2
+NACION,Banco,2,A,2,A,Se mantiene,Sin cambio,1.4,97.4,1.2
+ALFIN BANCO,Banco,4,B+,3,A-,Mejora,Sube 1 escalón,1.5,89.3,9.3
+BANCO EFECTIVA,Banco,3,A-,3,A-,Se mantiene,Sin cambio,1.1,96.7,2.2
+BANCO PICHINCHA,Banco,3,A-,3,A-,Se mantiene,Sin cambio,1.5,97.2,1.3
+CMAC AREQUIPA,Caja Municipal,3,A-,3,A-,Se mantiene,Sin cambio,2.0,95.1,2.9
+CMAC CUSCO,Caja Municipal,3,A-,3,A-,Se mantiene,Sin cambio,1.0,96.1,2.9
+CMAC HUANCAYO,Caja Municipal,3,A-,3,A-,Se mantiene,Sin cambio,1.1,95.7,3.2
+CRAC CENCOSUD SCOTIA,Caja Rural,3,A-,3,A-,Se mantiene,Sin cambio,1.0,97.3,1.7
+FINANCIERA CONFIANZA,Financiera,3,A-,3,A-,Se mantiene,Sin cambio,3.5,94.9,1.6
+FINANCIERA SURGIR,Financiera,3,A-,3,A-,Se mantiene,Sin cambio,3.2,95.5,1.4
+INFINANCE XP S.A.,Financiera,3,A-,3,A-,Se mantiene,Sin cambio,3.1,95.7,1.2
+AGROBANCO,Banco,4,B+,4,B+,Se mantiene,Sin cambio,3.1,93.9,3.0
+BANCO RIPLEY,Banco,4,B+,4,B+,Se mantiene,Sin cambio,1.0,94.1,4.9
+BANCOM,Banco,4,B+,4,B+,Se mantiene,Sin cambio,1.9,96.7,1.5
+CMAC ICA,Caja Municipal,4,B+,4,B+,Se mantiene,Sin cambio,1.1,95.1,3.8
+CMAC PIURA,Caja Municipal,5,B,4,B+,Mejora,Sube 1 escalón,2.3,81.9,15.8
+CMAC TRUJILLO,Caja Municipal,4,B+,4,B+,Se mantiene,Sin cambio,2.1,95.8,2.1
+CMAC MAYNAS,Caja Municipal,6,B-,6,B-,Se mantiene,Sin cambio,3.5,93.9,2.7
+CMCP LIMA,Caja Municipal,6,B-,6,B-,Se mantiene,Sin cambio,1.9,83.0,15.1
+CMAC TACNA,Caja Municipal,7,C+,7,C+,Se mantiene,Sin cambio,2.9,86.4,10.7
+CRAC LOS ANDES,Caja Rural,7,C+,7,C+,Se mantiene,Sin cambio,7.0,79.2,13.8
+FINANCIERA QAPAQ,Financiera,8,C,7,C+,Mejora,Sube 1 escalón,7.2,74.2,18.6
+CMAC PAITA,Caja Municipal,8,C,8,C,Se mantiene,Sin cambio,3.8,88.7,7.5
+CRAC PRYMERA,Caja Rural,8,C,8,C,Se mantiene,Sin cambio,3.1,93.4,3.5
+FINANC. PROEMPRESA,Financiera,8,C,8,C,Se mantiene,Sin cambio,13.3,83.7,3.0
+CRAC INCASUR,Caja Rural,9,C-,9,C-,Se mantiene,Sin cambio,3.5,89.9,6.6
+CMAC DEL SANTA,Caja Municipal,10,D+,10,D+,Se mantiene,Sin cambio,11.0,74.4,14.6

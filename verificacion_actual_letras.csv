@@ -1,0 +1,45 @@
+entidad,tipo_entidad,nota_anterior,nota_real,nota_predicha,nota_real_int,nota_pred_int,movimiento_real,movimiento_predicho,error_escalones
+BANCO DE CREDITO,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+BBVA,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+CITIBANK DEL PERU,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+INTERBANK,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+SANTANDER PERU,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+SCOTIABANK PERU,Banco,A+,A+,A+,1,1,Se mantiene,Se mantiene,0
+BANBIF,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+BANCO BCI,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+BANCO FALABELLA,Banco,A-,A,A,2,2,Mejora,Mejora,0
+BANCO GNB,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+BANK OF CHINA (PERU),Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+BN. SANTANDER CONS.,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+COFIDE,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+COMPARTAMOS BANCO,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+ICBC PERU BANK S.A.,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+MIBANCO,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+NACION,Banco,A,A,A,2,2,Se mantiene,Se mantiene,0
+BANCO EFECTIVA,Banco,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+BANCO PICHINCHA,Banco,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+CMAC AREQUIPA,Caja Municipal,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+CMAC CUSCO,Caja Municipal,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+CMAC HUANCAYO,Caja Municipal,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+CRAC CENCOSUD SCOTIA,Caja Rural,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+FINANCIERA CONFIANZA,Financiera,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+FINANCIERA SURGIR,Financiera,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+INFINANCE XP S.A.,Financiera,A-,A-,A-,3,3,Se mantiene,Se mantiene,0
+MITSUI AUTO FINANCE,Financiera,A-,A-,A,3,2,Se mantiene,Mejora,1
+AGROBANCO,Banco,B+,B+,B+,4,4,Se mantiene,Se mantiene,0
+ALFIN BANCO,Banco,B+,B+,A-,4,3,Se mantiene,Mejora,1
+BANCO RIPLEY,Banco,B+,B+,B+,4,4,Se mantiene,Se mantiene,0
+BANCOM,Banco,B+,B+,B+,4,4,Se mantiene,Se mantiene,0
+CMAC ICA,Caja Municipal,B+,B+,B+,4,4,Se mantiene,Se mantiene,0
+CMAC TRUJILLO,Caja Municipal,B+,B+,B+,4,4,Se mantiene,Se mantiene,0
+CMAC PIURA,Caja Municipal,B,B,B,5,5,Se mantiene,Se mantiene,0
+CMAC MAYNAS,Caja Municipal,B-,B-,B-,6,6,Se mantiene,Se mantiene,0
+CMCP LIMA,Caja Municipal,C+,B-,C+,6,7,Mejora,Se mantiene,1
+CMAC TACNA,Caja Municipal,C,C+,C,7,8,Mejora,Se mantiene,1
+CRAC LOS ANDES,Caja Rural,C+,C+,C+,7,7,Se mantiene,Se mantiene,0
+CMAC PAITA,Caja Municipal,C,C,C,8,8,Se mantiene,Se mantiene,0
+CRAC PRYMERA,Caja Rural,C,C,C,8,8,Se mantiene,Se mantiene,0
+FINANC. PROEMPRESA,Financiera,C,C,C,8,8,Se mantiene,Se mantiene,0
+FINANCIERA QAPAQ,Financiera,C,C,C,8,8,Se mantiene,Se mantiene,0
+CRAC INCASUR,Caja Rural,C-,C-,C-,9,9,Se mantiene,Se mantiene,0
+CMAC DEL SANTA,Caja Municipal,D+,D+,D+,10,10,Se mantiene,Se mantiene,0

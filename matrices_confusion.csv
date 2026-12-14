@@ -1,0 +1,16 @@
+clase,modelo,pred_empeora,pred_igual,pred_mejora
+real_empeora,LightGBM,24,58,3
+real_igual,LightGBM,81,899,60
+real_mejora,LightGBM,9,71,15
+real_empeora,Logistica,43,25,17
+real_igual,Logistica,179,673,188
+real_mejora,Logistica,26,42,27
+real_empeora,MLP,23,53,9
+real_igual,MLP,96,870,74
+real_mejora,MLP,10,73,12
+real_empeora,Persistencia,0,85,0
+real_igual,Persistencia,0,1040,0
+real_mejora,Persistencia,0,95,0
+real_empeora,Random_Forest,34,48,3
+real_igual,Random_Forest,100,896,44
+real_mejora,Random_Forest,14,68,13
